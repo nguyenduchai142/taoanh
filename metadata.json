@@ -1,0 +1,5 @@
+{
+  "name": "CoAsia Optics - Tạo ảnh thẻ AI",
+  "description": "Tải ảnh chân dung lên, app sẽ tự động xử lý khuôn mặt, cắt khung 4x6, đổi nền và thay trang phục bằng AI để tạo ảnh thẻ chuyên nghiệp.",
+  "requestFramePermissions": []
+}
